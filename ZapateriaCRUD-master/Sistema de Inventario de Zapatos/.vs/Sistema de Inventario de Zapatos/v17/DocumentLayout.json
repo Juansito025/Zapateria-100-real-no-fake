@@ -1,0 +1,121 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\JP\\Desktop\\ZapateriaCRUD-master 1\\ZapateriaCRUD-master\\Sistema de Inventario de Zapatos\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{252CBE2D-0CF1-4960-B7E9-15B4F7D55E1E}|Modelos\\Modelos.csproj|C:\\Users\\JP\\Desktop\\ZapateriaCRUD-master 1\\ZapateriaCRUD-master\\Sistema de Inventario de Zapatos\\modelos\\entidades\\zapato.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{252CBE2D-0CF1-4960-B7E9-15B4F7D55E1E}|Modelos\\Modelos.csproj|solutionrelative:modelos\\entidades\\zapato.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAFA9F0C-2093-4F6D-AFD5-919A0E4275C8}|Vista\\Vista.csproj|c:\\users\\jp\\desktop\\zapateriacrud-master 1\\zapateriacrud-master\\sistema de inventario de zapatos\\vista\\formularios\\frmmantenimientozapatos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{BAFA9F0C-2093-4F6D-AFD5-919A0E4275C8}|Vista\\Vista.csproj|solutionrelative:vista\\formularios\\frmmantenimientozapatos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAFA9F0C-2093-4F6D-AFD5-919A0E4275C8}|Vista\\Vista.csproj|C:\\Users\\JP\\Desktop\\ZapateriaCRUD-master 1\\ZapateriaCRUD-master\\Sistema de Inventario de Zapatos\\vista\\formularios\\frmmantenimientozapatos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BAFA9F0C-2093-4F6D-AFD5-919A0E4275C8}|Vista\\Vista.csproj|solutionrelative:vista\\formularios\\frmmantenimientozapatos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{252CBE2D-0CF1-4960-B7E9-15B4F7D55E1E}|Modelos\\Modelos.csproj|C:\\Users\\JP\\Desktop\\ZapateriaCRUD-master 1\\ZapateriaCRUD-master\\Sistema de Inventario de Zapatos\\modelos\\entidades\\talla.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{252CBE2D-0CF1-4960-B7E9-15B4F7D55E1E}|Modelos\\Modelos.csproj|solutionrelative:modelos\\entidades\\talla.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{252CBE2D-0CF1-4960-B7E9-15B4F7D55E1E}|Modelos\\Modelos.csproj|C:\\Users\\JP\\Desktop\\ZapateriaCRUD-master 1\\ZapateriaCRUD-master\\Sistema de Inventario de Zapatos\\modelos\\conexion\\conexiondb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{252CBE2D-0CF1-4960-B7E9-15B4F7D55E1E}|Modelos\\Modelos.csproj|solutionrelative:modelos\\conexion\\conexiondb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{252CBE2D-0CF1-4960-B7E9-15B4F7D55E1E}|Modelos\\Modelos.csproj|c:\\users\\jp\\desktop\\zapateriacrud-master 1\\zapateriacrud-master\\sistema de inventario de zapatos\\modelos\\entidades\\categorias.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{252CBE2D-0CF1-4960-B7E9-15B4F7D55E1E}|Modelos\\Modelos.csproj|solutionrelative:modelos\\entidades\\categorias.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "frmMantenimientoZapatos.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\JP\\Desktop\\ZapateriaCRUD-master 1\\ZapateriaCRUD-master\\Sistema de Inventario de Zapatos\\Vista\\Formularios\\frmMantenimientoZapatos.cs",
+              "RelativeDocumentMoniker": "Vista\\Formularios\\frmMantenimientoZapatos.cs",
+              "ToolTip": "C:\\Users\\JP\\Desktop\\ZapateriaCRUD-master 1\\ZapateriaCRUD-master\\Sistema de Inventario de Zapatos\\Vista\\Formularios\\frmMantenimientoZapatos.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Vista\\Formularios\\frmMantenimientoZapatos.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-17T00:21:04.63Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "frmMantenimientoZapatos.cs",
+              "DocumentMoniker": "C:\\Users\\JP\\Desktop\\ZapateriaCRUD-master 1\\ZapateriaCRUD-master\\Sistema de Inventario de Zapatos\\Vista\\Formularios\\frmMantenimientoZapatos.cs",
+              "RelativeDocumentMoniker": "Vista\\Formularios\\frmMantenimientoZapatos.cs",
+              "ToolTip": "C:\\Users\\JP\\Desktop\\ZapateriaCRUD-master 1\\ZapateriaCRUD-master\\Sistema de Inventario de Zapatos\\Vista\\Formularios\\frmMantenimientoZapatos.cs",
+              "RelativeToolTip": "Vista\\Formularios\\frmMantenimientoZapatos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T16:26:29.162Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Zapato.cs",
+              "DocumentMoniker": "C:\\Users\\JP\\Desktop\\ZapateriaCRUD-master 1\\ZapateriaCRUD-master\\Sistema de Inventario de Zapatos\\Modelos\\Entidades\\Zapato.cs",
+              "RelativeDocumentMoniker": "Modelos\\Entidades\\Zapato.cs",
+              "ToolTip": "C:\\Users\\JP\\Desktop\\ZapateriaCRUD-master 1\\ZapateriaCRUD-master\\Sistema de Inventario de Zapatos\\Modelos\\Entidades\\Zapato.cs",
+              "RelativeToolTip": "Modelos\\Entidades\\Zapato.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAuwCwAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T14:08:05.342Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Talla.cs",
+              "DocumentMoniker": "C:\\Users\\JP\\Desktop\\ZapateriaCRUD-master 1\\ZapateriaCRUD-master\\Sistema de Inventario de Zapatos\\Modelos\\Entidades\\Talla.cs",
+              "RelativeDocumentMoniker": "Modelos\\Entidades\\Talla.cs",
+              "ToolTip": "C:\\Users\\JP\\Desktop\\ZapateriaCRUD-master 1\\ZapateriaCRUD-master\\Sistema de Inventario de Zapatos\\Modelos\\Entidades\\Talla.cs",
+              "RelativeToolTip": "Modelos\\Entidades\\Talla.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T14:07:37.211Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Categorias.cs",
+              "DocumentMoniker": "C:\\Users\\JP\\Desktop\\ZapateriaCRUD-master 1\\ZapateriaCRUD-master\\Sistema de Inventario de Zapatos\\Modelos\\Entidades\\Categorias.cs",
+              "RelativeDocumentMoniker": "Modelos\\Entidades\\Categorias.cs",
+              "ToolTip": "C:\\Users\\JP\\Desktop\\ZapateriaCRUD-master 1\\ZapateriaCRUD-master\\Sistema de Inventario de Zapatos\\Modelos\\Entidades\\Categorias.cs",
+              "RelativeToolTip": "Modelos\\Entidades\\Categorias.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T14:07:21.106Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ConexionDB.cs",
+              "DocumentMoniker": "C:\\Users\\JP\\Desktop\\ZapateriaCRUD-master 1\\ZapateriaCRUD-master\\Sistema de Inventario de Zapatos\\Modelos\\Conexion\\ConexionDB.cs",
+              "RelativeDocumentMoniker": "Modelos\\Conexion\\ConexionDB.cs",
+              "ToolTip": "C:\\Users\\JP\\Desktop\\ZapateriaCRUD-master 1\\ZapateriaCRUD-master\\Sistema de Inventario de Zapatos\\Modelos\\Conexion\\ConexionDB.cs",
+              "RelativeToolTip": "Modelos\\Conexion\\ConexionDB.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T14:06:06.683Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

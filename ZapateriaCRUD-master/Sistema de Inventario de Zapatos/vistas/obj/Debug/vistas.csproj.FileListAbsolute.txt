@@ -1,0 +1,11 @@
+C:\Users\Estudiante\Documents\ZapateriaCRUD-master\Sistema de Inventario de Zapatos\vistas\bin\Debug\vistas.dll
+C:\Users\Estudiante\Documents\ZapateriaCRUD-master\Sistema de Inventario de Zapatos\vistas\bin\Debug\vistas.pdb
+C:\Users\Estudiante\Documents\ZapateriaCRUD-master\Sistema de Inventario de Zapatos\vistas\bin\Debug\Modelos.dll
+C:\Users\Estudiante\Documents\ZapateriaCRUD-master\Sistema de Inventario de Zapatos\vistas\bin\Debug\Modelos.pdb
+C:\Users\Estudiante\Documents\ZapateriaCRUD-master\Sistema de Inventario de Zapatos\vistas\obj\Debug\vistas.csproj.AssemblyReference.cache
+C:\Users\Estudiante\Documents\ZapateriaCRUD-master\Sistema de Inventario de Zapatos\vistas\obj\Debug\vistas.Formularios.frmMantenimientoZapatos.resources
+C:\Users\Estudiante\Documents\ZapateriaCRUD-master\Sistema de Inventario de Zapatos\vistas\obj\Debug\vistas.csproj.GenerateResource.cache
+C:\Users\Estudiante\Documents\ZapateriaCRUD-master\Sistema de Inventario de Zapatos\vistas\obj\Debug\vistas.csproj.CoreCompileInputs.cache
+C:\Users\Estudiante\Documents\ZapateriaCRUD-master\Sistema de Inventario de Zapatos\vistas\obj\Debug\vistas.csproj.Up2Date
+C:\Users\Estudiante\Documents\ZapateriaCRUD-master\Sistema de Inventario de Zapatos\vistas\obj\Debug\vistas.dll
+C:\Users\Estudiante\Documents\ZapateriaCRUD-master\Sistema de Inventario de Zapatos\vistas\obj\Debug\vistas.pdb
